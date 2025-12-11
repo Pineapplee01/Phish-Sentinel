@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Sentinel",
+  "version": "1.0",
+  "description": "Detect phishing emails",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://mail.qq.com/*",
+    "https://*.mail.qq.com/*",
+    "http://localhost:5000/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.qq.com/*",
+        "https://*.mail.qq.com/*"
+      ],
+      "js": ["content_script.js"],
+      "run_at": "document_end",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

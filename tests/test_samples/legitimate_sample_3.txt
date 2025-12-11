@@ -1,0 +1,30 @@
+Subject: Meeting Reschedule - Project Review
+From: manager@company.com
+To: team@company.com
+Date: Mon, 5 Dec 2025 15:30:00 +0800
+
+Hi Team,
+
+Due to a scheduling conflict, I need to reschedule our project review meeting.
+
+Original Time: Dec 6, 2025 at 2:00 PM
+New Time: Dec 7, 2025 at 10:00 AM
+Location: Conference Room B
+
+Agenda:
+1. Q4 Progress Update
+2. Budget Review
+3. Next Quarter Planning
+4. Q&A
+
+Please confirm your attendance by replying to this email.
+
+Meeting materials will be shared via our project management system:
+https://project.company.com/review-2025-q4
+
+See you there!
+
+Best regards,
+John Smith
+Project Manager
+company.com | +1-234-567-8900

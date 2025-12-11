@@ -1,0 +1,31 @@
+Subject: Security Alert: Your account password was changed
+From: noreply@bankofamerica.com
+To: user@example.com  
+Date: Mon, 5 Dec 2025 11:45:00 +0800
+
+URGENT: Your Bank Account Requires Immediate Attention
+
+Dear Customer,
+
+We have detected unusual activity on your Bank of America account ending in 1234.
+
+Your password was changed at 11:30 AM from an unrecognized device.
+
+If this was not you, please click below to secure your account:
+http://bit.ly/bankverify123
+
+You must verify your identity by providing:
+- Full account number
+- Social Security Number  
+- Date of birth
+- Mother's maiden name
+
+Failure to respond within 2 hours will result in permanent account closure.
+
+VERIFY NOW: http://bankofamerica-secure.gq/verify
+
+Bank of America Security
+DO NOT share this email
+
+Account Services
+Bank of America, N.A.

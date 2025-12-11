@@ -1,0 +1,28 @@
+Subject: Monthly Newsletter - Security Tips
+From: noreply@company.com
+To: team@example.com
+Date: Mon, 5 Dec 2025 09:00:00 +0800
+
+Hi Team,
+
+Welcome to our monthly security awareness newsletter!
+
+This month's tips:
+
+1. Always verify sender email addresses
+2. Never click on suspicious links
+3. Use strong, unique passwords
+4. Enable two-factor authentication
+5. Report phishing attempts to IT
+
+Upcoming Training:
+- Cybersecurity Workshop: Dec 15, 2025
+- Password Manager Demo: Dec 20, 2025
+
+For more information, visit our intranet:
+https://intranet.company.com/security
+
+Stay safe online!
+
+IT Security Team
+company.com

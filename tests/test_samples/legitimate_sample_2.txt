@@ -1,0 +1,28 @@
+Subject: Your Order #12345 Has Shipped
+From: orders@amazon.com
+To: customer@example.com
+Date: Mon, 5 Dec 2025 14:20:00 +0800
+
+Hello,
+
+Good news! Your order has been shipped and is on its way.
+
+Order Number: 12345
+Tracking Number: 1Z999AA10123456784
+Expected Delivery: Dec 8, 2025
+
+You can track your package here:
+https://www.amazon.com/tracking?order=12345
+
+Order Details:
+- Product: Wireless Mouse
+- Quantity: 1
+- Total: $29.99
+
+Thank you for shopping with Amazon!
+
+If you have any questions, contact customer service:
+https://www.amazon.com/contact
+
+Best regards,
+Amazon Customer Service

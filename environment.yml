@@ -1,0 +1,33 @@
+name: phish-sentinel
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - git
+
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+
+  - pip:
+      - fastapi==0.110.0
+      - uvicorn==0.27.1
+      - python-multipart==0.0.9
+      - email-validator==2.1.1
+
+      - transformers==4.37.2
+      - sentencepiece==0.1.99
+      - accelerate==0.27.2
+      - peft==0.8.2
+
+      - beautifulsoup4==4.12.3
+      - scikit-learn==1.4.0
+      - pandas==2.2.0
+      - numpy==1.26.4
+      - tqdm==4.66.1
+      - requests==2.31.0

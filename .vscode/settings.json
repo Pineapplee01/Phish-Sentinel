@@ -1,0 +1,18 @@
+{
+    "python.defaultInterpreterPath": "D:\\Anaconda\\envs\\phish-sentinel\\python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/backend",
+        "${workspaceFolder}/frontend"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "warning",
+        "reportMissingModuleSource": "none"
+    },
+    "[python]": {
+        "editor.formatOnSave": true
+    },
+    "python.terminal.activateEnvironment": true,
+    "python.condaPath": "D:\\Anaconda\\Scripts\\conda.exe"
+}

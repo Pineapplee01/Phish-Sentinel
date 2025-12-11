@@ -1,0 +1,25 @@
+Subject: URGENT: Your Account Will Be Suspended
+From: security@paypa1-verify.com
+To: user@example.com
+Date: Mon, 5 Dec 2025 10:30:00 +0800
+
+Dear Valued Customer,
+
+URGENT ACTION REQUIRED!!!
+
+We have detected suspicious activity on your PayPal account. Your account will be SUSPENDED within 24 hours unless you verify your information immediately.
+
+Click here to verify now: http://paypal-secure-verify.tk/login?ref=urgent
+
+If you do not verify within 24 hours, you will lose access to your funds PERMANENTLY.
+
+Verification requires:
+- Full name
+- Credit card number
+- Social security number
+- Mother's maiden name
+
+Act NOW before it's too late!
+
+PayPal Security Team
+DO NOT REPLY TO THIS EMAIL
