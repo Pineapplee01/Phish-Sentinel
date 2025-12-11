@@ -3,8 +3,8 @@
 Phishing Sentinel - Email Parser v1.0
 """
 
-from backend.schemas import ParsedEmail, UrlInfo, EmailMeta
-from backend.core.feature_extractors import extract_features_from_txt, extract_features_from_html
+from schemas import ParsedEmail, UrlInfo, EmailMeta
+from core.feature_extractors import extract_features_from_txt, extract_features_from_html
 import re
 import email
 from email import policy

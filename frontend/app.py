@@ -302,23 +302,22 @@ with st.sidebar:
     mode_labels = {
         "rule": "📋 规则检测（快速）",
         "ml": "🤖 DistilBERT AI 检测",
-        "hybrid": "⚡ 混合检测（推荐）",
     }
     detection_mode = st.selectbox(
         "选择检测方式",
-        options=["rule", "ml", "hybrid"],
+        options=["rule", "ml"],
         format_func=lambda x: mode_labels[x],
         index=0,
-        help="rule=规则引擎, ml=DistilBERT模型, hybrid=规则+AI混合",
+        help="rule=规则引擎, ml=DistilBERT模型",
     )
     
     # 模式说明
     mode_info = {
         "rule": "使用规则引擎快速检测，无需 GPU",
         "ml": "使用 DistilBERT 深度学习模型分析",
-        "hybrid": "结合规则 + AI 模型，准确率最高",
     }
     st.caption(f"💡 {mode_info.get(detection_mode, '')}")
+
     
     st.markdown("---")
     
@@ -442,7 +441,7 @@ with col_upload:
             files = {"file": (uploaded_file.name, buffer, "application/octet-stream")}
             
             # 阶段 2: 发送请求（包含检测模式）
-            mode_name = {"rule": "规则", "ml": "AI 模型", "hybrid": "混合"}
+            mode_name = {"rule": "规则", "ml": "AI 模型"}
             status_text.markdown(f"🔄 **正在使用{mode_name.get(detection_mode, '')}分析邮件...**")
             progress_bar.progress(50)
             

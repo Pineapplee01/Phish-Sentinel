@@ -1,7 +1,7 @@
 import re
 from typing import List, Dict
 from pathlib import Path
-from backend.schemas import ParsedEmail, UrlInfo, EmailMeta
+from schemas import ParsedEmail, UrlInfo, EmailMeta
 
 def extract_urls_from_text(text: str) -> List[UrlInfo]:
     url_pattern = re.compile(r'(https?://[\w\.-/?&=%#]+)')
